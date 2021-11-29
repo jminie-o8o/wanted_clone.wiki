@@ -1,5 +1,5 @@
 Issue List
-- [이미지 바로가기](https://ifh.cc/g/vd81pG.jpg)
+- [이미지 바로가기](https://ibb.co/wrzBtpG)
 
 Issue detail
 - [이미지 바로가기](https://ifh.cc/g/GtbM9v.jpg)
